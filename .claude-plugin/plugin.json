@@ -1,0 +1,8 @@
+{
+  "name": "mon-arsenal",
+  "version": "1.0.0",
+  "description": "Skills, agents et hooks pour générer, relire, tester et sécuriser un projet JavaScript.",
+  "author": {
+    "name": "webodevelop-ctrl"
+  }
+}

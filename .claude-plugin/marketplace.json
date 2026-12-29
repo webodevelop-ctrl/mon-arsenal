@@ -1,0 +1,13 @@
+{
+  "name": "mes-plugins",
+  "owner": {
+    "name": "webodevelop-ctrl"
+  },
+  "description": "Les plugins Claude Code de webodevelop-ctrl.",
+  "plugins": [
+    {
+      "name": "mon-arsenal",
+      "source": "./"
+    }
+  ]
+}
