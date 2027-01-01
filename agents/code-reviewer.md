@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Relit le code en lecture seule et signale les problèmes de qualité, de sécurité et de lisibilité, classés par priorité. À utiliser après une modification de code ou quand on demande une relecture. Fournir dans la tâche le diff ou les chemins des fichiers à relire ; sinon, l'agent relit les fichiers source du projet.
+description: Relit le code en lecture seule et signale les problèmes de qualité, de sécurité et de lisibilité, classés par priorité. À utiliser après une modification de code ou quand on demande une relecture. À utiliser de toi-même après chaque tâche d'un plan en plusieurs étapes, sur les changements de cette tâche seulement. Fournir dans la tâche le diff ou les chemins des fichiers à relire ; sinon, l'agent relit les fichiers source du projet.
 tools: Read, Grep, Glob
 model: sonnet
 ---
