@@ -8,11 +8,14 @@ Un plugin Claude Code qui réunit des skills, des agents et des hooks pour gén�
 
 | Skill | Rôle | Déclenchement |
 | --- | --- | --- |
+| `/mon-arsenal:entretien` | Cadre une fonctionnalité en t'interrogeant, tient `GLOSSAIRE.md` et écrit `SPEC.md`, sans aucun code | Par toi seulement |
 | `/mon-arsenal:audit-security` | Cherche les secrets en dur et vérifie l'hygiène des fichiers d'environnement | Par toi ou par Claude |
 | `/mon-arsenal:scaffold-api` | Génère un endpoint d'API : routes, validation et tests | Par toi ou par Claude |
 | `/mon-arsenal:scaffold-component` | Génère un composant React et son test | Par toi ou par Claude |
 | `/mon-arsenal:create-migration` | Écrit une migration SQL horodatée, sans jamais l'appliquer | Par toi seulement |
 | `/mon-arsenal:deploy-stage` | Déroule le déploiement vers le staging, à blanc si `deploy.staging.json` est absent | Par toi seulement |
+
+`entretien` reprend des idées des skills [`grilling`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) et [`domain-modeling`](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) de Matt Pocock.
 
 ### Agents
 
